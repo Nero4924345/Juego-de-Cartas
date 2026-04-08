@@ -1,2 +1,2 @@
-# Juego-de-Cartas
-En este repositorio se encuentra un sencillo juego de memoria programado en java 
+# memory card game
+This repository contains a simple memory game programmed in Java.using JFrame for the GUI.
