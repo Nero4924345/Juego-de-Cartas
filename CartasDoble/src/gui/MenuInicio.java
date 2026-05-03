@@ -67,8 +67,8 @@ add(fondo, BorderLayout.CENTER);
         btnFacil.setText("FACIL");
         btnFacil.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnFacil.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseExited(java.awt.event.MouseEvent evt) {
-                btnFacilMouseExited(evt);
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnFacilMouseClicked(evt);
             }
         });
        
@@ -77,8 +77,8 @@ add(fondo, BorderLayout.CENTER);
         btnMedio.setText("MEDIO");
         btnMedio.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnMedio.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseExited(java.awt.event.MouseEvent evt) {
-                btnMedioMouseExited(evt);
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnMedioMouseClicked(evt);
             }
         });
 
@@ -86,8 +86,8 @@ add(fondo, BorderLayout.CENTER);
         btnDificil.setText("DIFICIL");
         btnDificil.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnDificil.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseExited(java.awt.event.MouseEvent evt) {
-                btnDificilMouseExited(evt);
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnDificilMouseClicked(evt);
             }
         });
 
@@ -95,8 +95,8 @@ add(fondo, BorderLayout.CENTER);
         btnJugar.setText("JUGAR");
         btnJugar.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnJugar.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mouseExited(java.awt.event.MouseEvent evt) {
-                btnJugarMouseExited(evt);
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                btnJugarMouseClicked(evt);
             }
         });
        
@@ -169,27 +169,27 @@ add(fondo, BorderLayout.CENTER);
 
     
 
-    private void btnFacilMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnFacilMouseExited
+    private void btnFacilMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnFacilMouseClicked
         // TODO add your handling code here:
 dificultadSeleccionada = ConfigJuego.FACIL; // Actualiza la dificultad seleccionada al hacer clic en el botón
-    }//GEN-LAST:event_btnFacilMouseExited
+    }//GEN-LAST:event_btnFacilMouseClicked
 
-    private void btnMedioMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnMedioMouseExited
+    private void btnMedioMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnMedioMouseClicked
         // TODO add your handling code here:
         dificultadSeleccionada = ConfigJuego.MEDIO; // Actualiza la dificultad seleccionada al hacer clic en el botón
-    }//GEN-LAST:event_btnMedioMouseExited
+    }//GEN-LAST:event_btnMedioMouseClicked
 
-    private void btnDificilMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnDificilMouseExited
+    private void btnDificilMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnDificilMouseClicked
         // TODO add your handling code here:
         dificultadSeleccionada = ConfigJuego.DIFICIL; // Actualiza la dificultad seleccionada al hacer clic en el botón
-    }//GEN-LAST:event_btnDificilMouseExited
+    }//GEN-LAST:event_btnDificilMouseClicked
 
-    private void btnJugarMouseExited(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnJugarMouseExited
+    private void btnJugarMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_btnJugarMouseClicked
         // TODO add your handling code here:
         PlayGame playGame = new PlayGame(dificultadSeleccionada); // Crea la ventana del juego con la dificultad seleccionada
         playGame.setVisible(true); // Muestra la ventana del juego
         dispose(); // Cierra el menú de inicio
-    }//GEN-LAST:event_btnJugarMouseExited
+    }//GEN-LAST:event_btnJugarMouseClicked
 
     /**
      * @param args the command line arguments
